@@ -1,4 +1,4 @@
-FROM ghcr.io/linuxserver/webtop:fedora-mate@sha256:7c8321bf3686a6659fea81cc8a82f0b2b77096617720b2e2ba179e0308c73b82 AS BASE
+FROM ghcr.io/linuxserver/webtop:fedora-mate@sha256:ccd8644458ac6f005b5369089feb1baf5207d43d2aec0bf4d4c70bb5dae83122 AS BASE
 
 COPY root/ /
 
